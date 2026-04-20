@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">YOYYO BT</string>
+    <string name="status_disconnected">Desconectado</string>
+    <string name="status_connected">Conectado</string>
+    <string name="btn_connect">Conectar</string>
+    <string name="btn_disconnect">Desconectar</string>
+    <string name="btn_refresh">Actualizar</string>
+    <string name="mode_line">Modo 1: Línea</string>
+    <string name="mode_maze">Modo 2: Laberinto</string>
+    <string name="mode_remote">Modo 3: Remoto</string>
+    <string name="speed_plus">+</string>
+    <string name="speed_minus">-</string>
+    <string name="forward">F</string>
+    <string name="back">B</string>
+    <string name="left">L</string>
+    <string name="right">R</string>
+    <string name="stop">S</string>
+</resources>
